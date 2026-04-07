@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <!-- Cloud shape -->
+  <path d="M196 176H60c-15.5 0-28-12.5-28-28 0-12.2 7.8-22.5 18.7-26.3-.5-2-.7-4.1-.7-6.2 0-17.7 14.3-32 32-32 4.4 0 8.6.9 12.4 2.5C101.8 73.6 114 64 128 64s26.2 9.6 33.6 22c3.8-1.6 8-2.5 12.4-2.5 17.7 0 32 14.3 32 32 0 2.1-.2 4.2-.7 6.2C216.2 125.5 224 135.8 224 148c0 15.5-12.5 28-28 28z" fill="url(#brand)"/>
+  <!-- Envelope body -->
+  <rect x="88" y="100" width="80" height="56" rx="5" fill="#fff" fill-opacity=".95"/>
+  <!-- Envelope flap (V) -->
+  <path d="M90 103l38 26 38-26" fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Content lines -->
+  <line x1="100" y1="140" x2="156" y2="140" stroke="#16a34a" stroke-width="2" stroke-linecap="round" opacity=".25"/>
+  <line x1="100" y1="148" x2="140" y2="148" stroke="#16a34a" stroke-width="2" stroke-linecap="round" opacity=".18"/>
+</svg>

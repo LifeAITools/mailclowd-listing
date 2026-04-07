@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lifeaitools/mailclowd",
+  "title": "MailClowd",
+  "description": "AI-powered email management MCP server — 24 tools for reading, composing, searching, and organizing email with RBAC, audit logging, and multi-account support.",
+  "version": "0.1.0",
+  "vendor": {
+    "name": "LifeAITools"
+  },
+  "homepage": "https://mailclowd.com",
+  "repository": {
+    "url": "https://github.com/LifeAITools/mailclowd-listing",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mail.kiberos.ai/api/mail/mcp"
+    }
+  ]
+}
